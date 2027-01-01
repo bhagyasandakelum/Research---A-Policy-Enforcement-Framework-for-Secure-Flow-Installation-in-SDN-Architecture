@@ -1,25 +1,15 @@
-#Reseach Project - Weekly Diary
+# Abstract
 
-Week 01 – Initial Literature Review
-
-Started reviewing research publications related to SDN security and secure flow installation. Focused on understanding the research problem, existing security challenges in SDN control planes, and the importance of enforcing policies before installing flow rules.
-
-Week 02 – Review of Existing Approaches
-
-Continued reviewing related research papers, particularly focusing on existing SDN security mechanisms such as FortNOX and FlowGuard. Studied their approaches to flow rule authorization, conflict detection, and prevention of unauthorized flow installations.
-
-Week 03 – Research Gap Analysis
-
-Analysed the limitations of existing approaches by comparing different research findings. Focused on identifying gaps in authorization checking and flow conflict detection, and refined the research direction based on the literature review.
-
-Week 04 – Proposed Methodology Development
-
-Further studied the technical aspects of SDN flow installation and developed the proposed framework methodology. Explored the roles of the Ryu controller, Mininet, and Open vSwitch in implementing and testing the proposed solution.
-
-Week 05 – Research Proposal Refinement
-
-Reviewed and refined the submitted research proposal based on the literature findings and proposed methodology. Worked on organizing the research background, objectives, research gap, and implementation approach for the upcoming proposal presentation.
-
-Week 06 – Proposal Presentation Preparation
-
-Prepared the research proposal presentation slides and organized the key research components into a clear presentation. Practiced the presentation, revised technical explanations, and prepared for potential viva questions regarding the research problem, literature review, and methodology.
+Software-Defined Networking (SDN) separates network control from packet forwarding,
+allowing controller applications to install flow rules dynamically. However, rules from
+different applications or rules that are misconfigured may overlap and cause behavior that
+violates network security policies. This study proposes a lightweight, rule-based guard
+that checks selected flow requests against authorization policies and previously accepted
+rules before installation. The solution will be implemented in the Ryu SDN controller
+and evaluated using Mininet with Open vSwitch. Experiments will use a documented set
+of labeled cases: permitted flows, prohibited flows, non-conflicting rules, and overlapping
+rules with contradictory actions. The guard will be compared with a baseline controller
+using violation-prevention rate, conflict detection rate, false-rejection rate, rule-decision
+latency and basic network functionality. Expected outcomes are a working prototype, a
+reproducible test suite and evidence about the security benefit and processing overhead
+of pre-installation checks in the selected scenarios.
